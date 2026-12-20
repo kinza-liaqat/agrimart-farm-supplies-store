@@ -1,4 +1,4 @@
-# AgriMart — Farm Supplies Store
+# AgriMart: Farm Supplies Store
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -27,13 +27,13 @@ A mobile-friendly e-commerce website for an agricultural supplies business. Farm
 
 ## Key Features
 
-- **Product catalogue** — 20 products across Seeds, Fertilizer, Tools & Machinery, Crop Protection, Irrigation and Animal Care, with search suggestions, category/crop/brand filters, price range, in-stock and deals filters, sorting, grid/list view and wishlist.
-- **Clear pricing** — every product shows its pack size, stock count, rating and discount. Product pages add pack-size options and a bulk pricing table (for example Hybrid Maize Seeds DK-720 at $24.99, $23.74 per bag for 10–24 bags, $22.49 for 25+), and bulk savings are applied in the cart.
-- **WhatsApp ordering** — product and cart WhatsApp buttons open a panel with the order message already written, plus Copy Message and Open WhatsApp actions, so a farmer who prefers chatting can order without filling a long form. A bulk-orders contact panel covers phone, WhatsApp quote and message options.
-- **Cart and checkout** — cart drawer with quantity controls, promo code (`FARM10`), delivery-area fees with free-delivery thresholds, and payment by card, mobile wallet or cash on delivery, with form validation and an order confirmation number.
-- **Order tracking** — customers enter their order number and see a status timeline from placed to delivered.
-- **Seller admin** — revenue and order summary, 7-day sales chart, low-stock alerts, product search, add/edit/delete products, stock and price control, and order status updates. Changes made in admin appear in the shop straight away.
-- **Mobile-first layout** — full-width search, category menu and a sticky Cart / WhatsApp Order bar on phones, with no sideways scrolling at 390px.
+- **Product catalogue**: 20 products across Seeds, Fertilizer, Tools & Machinery, Crop Protection, Irrigation and Animal Care, with search suggestions, category/crop/brand filters, price range, in-stock and deals filters, sorting, grid/list view and wishlist.
+- **Clear pricing**: every product shows its pack size, stock count, rating and discount. Product pages add pack-size options and a bulk pricing table (for example Hybrid Maize Seeds DK-720 at $24.99, $23.74 per bag for 10–24 bags, $22.49 for 25+), and bulk savings are applied in the cart.
+- **WhatsApp ordering**: product and cart WhatsApp buttons open a panel with the order message already written, plus Copy Message and Open WhatsApp actions, so a farmer who prefers chatting can order without filling a long form. A bulk-orders contact panel covers phone, WhatsApp quote and message options.
+- **Cart and checkout**: cart drawer with quantity controls, promo code (`FARM10`), delivery-area fees with free-delivery thresholds, and payment by card, mobile wallet or cash on delivery, with form validation and an order confirmation number.
+- **Order tracking**: customers enter their order number and see a status timeline from placed to delivered.
+- **Seller admin**: revenue and order summary, 7-day sales chart, low-stock alerts, product search, add/edit/delete products, stock and price control, and order status updates. Changes made in admin appear in the shop straight away.
+- **Mobile-first layout**: full-width search, category menu and a sticky Cart / WhatsApp Order bar on phones, with no sideways scrolling at 390px.
 
 ## Pages
 
@@ -115,6 +115,6 @@ The store is intentionally one self-contained file (about 8.2 MB, mostly embedde
 
 ## Author
 
-**Kinza L.** — WordPress Developer specialising in Elementor, WooCommerce and SEO. Top Rated on Upwork with 100% Job Success.
+**Kinza L.**: WordPress Developer specialising in Elementor, WooCommerce and SEO. Top Rated on Upwork with 100% Job Success.
 
 Services: WordPress and WooCommerce websites, Elementor design, landing pages, website migration, speed work and bug fixes.
